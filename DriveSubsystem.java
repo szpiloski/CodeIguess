@@ -3,7 +3,7 @@ package org.firstinspires.ftc.teamcode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
-public class TuffMech { // assume battery is on back
+public class DriveSubsystem { // assume battery is on back
     private DcMotor motor0; // LF
     private DcMotor motor1; // RF
     private DcMotor motor2; // LB
