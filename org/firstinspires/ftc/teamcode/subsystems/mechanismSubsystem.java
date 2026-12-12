@@ -3,7 +3,7 @@ package org.firstinspires.ftc.teamcode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
-public class MechanismSubsystem {
+public class mechanismSubsystem {
     private DcMotor motor4; 
 
     public void init(HardwareMap hwMap) {
