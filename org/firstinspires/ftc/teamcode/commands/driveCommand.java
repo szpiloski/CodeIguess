@@ -7,7 +7,7 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 public class tuff extends OpMode { 
 
    
-    DriveSubsystem robot = new DriveSubsystem();
+    driveSubsystem robot = new driveSubsystem();
 
     @Override
     public void init() {
